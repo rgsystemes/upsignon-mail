@@ -10,9 +10,9 @@
   "en": {
     "subject": "A new device is knocking at the door of your UpSignOn vault 🔐",
     "content1": "Hello,",
-    "content2": "A new device { deviceName } ({ deviceType } { deviceOS }) wants to join your UpSignOn vault.",
+    "content2": "A new device { deviceName } ({ deviceType } { deviceOSAndVersion }) wants to join your UpSignOn vault.",
     "content3": "To authorize it, please enter the following code in the interface:",
-    "availableCode": "This code is valid until { availableCodeDate } at { expirationTime }.",
+    "availableCode": "This code is valid until { expirationDate } at { expirationTime }.",
     "warning": "If you are not the originator of this request, don't worry: do not validate anything and contact your administrator to investigate 🔎 👮️"
   }
 }

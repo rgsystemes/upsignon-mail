@@ -1,4 +1,4 @@
-import { Button, Section, Text } from '@react-email/components'
+import { Button, Section, Text } from 'react-email'
 import { FormattedMessage } from 'react-intl'
 
 import { Layout } from '../_partials/layout/index.js'

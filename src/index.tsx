@@ -1,4 +1,4 @@
-import { render, toPlainText } from '@react-email/render'
+import { render, toPlainText } from 'react-email'
 
 import { type AnyMailConfig, type TemplateName, registry } from './templates/index.js'
 

@@ -1,7 +1,5 @@
-import { Container, Tailwind } from '@react-email/components'
-import { Body } from '@react-email/components'
-import { Head, Html } from '@react-email/components'
 import { ReactNode } from 'react'
+import { Body, Container, Head, Html, Tailwind } from 'react-email'
 import { IntlProvider } from 'react-intl'
 
 import { Locales } from '../../index.js'
@@ -22,11 +20,11 @@ export const Layout = ({ children, messages, locale, hideHeaderImage }: TLayoutP
   }
 
   return (
-    <Html>
+    <Html lang={locale}>
       <Head />
       <IntlProvider messages={mergedMessages} locale={locale}>
         <Tailwind config={tailwindConfig}>
-          <Body className="font-sans">
+          <Body lang={locale} className="font-sans">
             <Container className="mt-4 bg-white">
               <Header hideImage={hideHeaderImage} />
               {children}

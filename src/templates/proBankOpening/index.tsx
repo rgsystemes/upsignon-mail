@@ -1,4 +1,4 @@
-import { Button, Img, Link, Section, Text } from '@react-email/components'
+import { Button, Img, Link, Section, Text } from 'react-email'
 import { FormattedMessage } from 'react-intl'
 
 import { generateQRCode } from '../../helpers/generateQRCode.js'

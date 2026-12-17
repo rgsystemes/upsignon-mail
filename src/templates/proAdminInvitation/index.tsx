@@ -1,4 +1,4 @@
-import { Button, Link, Section, Text } from '@react-email/components'
+import { Button, Link, Section, Text } from 'react-email'
 import { FormattedMessage } from 'react-intl'
 
 import { formatRemainingTime } from '../../helpers/formatRemainingTime.js'

@@ -1,4 +1,4 @@
-import { Img, Link, Section, Text } from '@react-email/components'
+import { Img, Link, Section, Text } from 'react-email'
 import { FormattedMessage } from 'react-intl'
 
 export const Footer = () => {

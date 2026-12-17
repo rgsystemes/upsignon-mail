@@ -24,7 +24,7 @@ export const Layout = ({ children, messages, locale, hideHeaderImage }: TLayoutP
       <Head />
       <IntlProvider messages={mergedMessages} locale={locale}>
         <Tailwind config={tailwindConfig}>
-          <Body className="font-sans">
+          <Body lang={locale} className="font-sans">
             <Container className="mt-4 bg-white">
               <Header hideImage={hideHeaderImage} />
               {children}
